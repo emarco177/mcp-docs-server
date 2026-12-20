@@ -1,0 +1,12 @@
+[project]
+name = "mcp-docs-server"
+version = "0.1.0"
+description = "Search and read the MCP documentation with two FastMCP tools."
+requires-python = ">=3.12"
+dependencies = [
+    "fastmcp==4.2.10",
+    "httpx==0.28.1",
+]
+
+[tool.uv]
+package = false
